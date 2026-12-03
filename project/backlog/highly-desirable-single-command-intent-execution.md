@@ -1,9 +1,15 @@
 # Highly desirable — ejecución de intenciones completas
 
 - Fecha: 2026-10-13
-- Estado: idea / capacidad futura, no implementada ni comprometida para el hito actual
+- Estado: capacidad conceptual en pausa; implementación parcial en Fabrícamelo (FAB-018), ejecución integral pendiente
 - Deseabilidad: **MUY ALTA**
 - Proyecto: Intent-Based-UI / Fabrícamelo
+
+## Decisión de alcance — 2026-12-03
+
+IBUI conserva la especificación conceptual y los principios independientes del canal y del dominio. Fabrícamelo es responsable de implementar y validar el caso concreto de creación de pedidos en una sola instrucción, registrado en su [backlog de producto](https://github.com/cramoscr/fabricamelo/blob/main/project/backlog/product-backlog.md#single-instruction-order-creation--future-candidate).
+
+FAB-018 ya aporta interpretación común y extracción de cliente y producto de una frase compuesta; todavía no se ha demostrado el registro transaccional completo sin diálogo adicional. IBUI permanece en pausa: no se inicia trabajo paralelo y, cuando se retome, se evaluará la extracción de componentes reutilizables a partir de la experiencia de Fabrícamelo.
 
 ## Visión
 
