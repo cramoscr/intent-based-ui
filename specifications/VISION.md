@@ -1,6 +1,6 @@
 # Intent-Based-UI (IBUI)
 
-**Status:** Concept and name approved; exploration and prototyping pending.
+**Status (2026-12-12):** Concept approved; IBUI web pilot delivered for IBUI-001–004 and validated in production. Generalized framework and broader user validation remain pending; feature development paused.
 
 ## Vision
 
@@ -28,8 +28,8 @@ Compare task success, steps, time, errors, and perceived ease with the existing 
 
 IBUI is now an **independent project**. [Fabrícamelo](https://github.com/cramoscr/fabricamelo) and [Cirios-App](https://github.com/cramoscr/cirios-app) are related projects; Cirios-App is the first testbed. The previously approved [Cirios-App ADR-UX-001](https://github.com/cramoscr/cirios-app/blob/main/docs/ADR-UX-001-TIENDA-TALLER.md) remains relevant: Tienda and Taller are separate experiences with a common intent-first philosophy.
 
-The pilot should remain isolated from FAB-011 and production. Do not assume a generic framework, frontend rewrite, database migration, or production deployment. A universal transaction protocol is a separate research question, not an established IBUI feature.
+Keep IBUI independent of FAB-011 and other projects. The initial IBUI web pilot **has** been published in production; further deployment still requires explicit authorization. Do not infer a generic framework, frontend rewrite, database migration, or shared voice/web runtime from the working pilot. A universal transaction protocol is a separate research question, not an established IBUI feature.
 
 ## Next steps
 
-Review Cirios-App branches and FAB-011 status; build a small prototype; validate with real tasks; then decide whether to adopt, revise, or discard the concept.
+Revisit real usage and task outcomes from the delivered web pilot before resuming IBUI development. IBUI-003.1 (streamlined order dialogue) remains pending. FAB-019 and D-010 advances in Fabrícamelo's **separate Alexa channel** offer UX learning, not additional delivered IBUI capabilities. Decide whether to refine, pause further, or generalize only after evidence.
