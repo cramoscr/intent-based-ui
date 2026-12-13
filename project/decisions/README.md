@@ -23,3 +23,14 @@ Cirios-App is the first real-world testbed. Prototype work should be isolated fr
 **Status:** Accepted. [Read the full ADR](ADR-001-visual-consistency-and-theme-independence.md).
 
 Use Cirios-App's verified typography and visual styling as the initial reference while keeping IBUI's interaction model and themes independent.
+
+
+## DEC-004 — Reconcile delivered IBUI pilot and separate Alexa milestones (2026-12-12)
+
+**Status:** Documentation reconciliation; no new release or architecture approval.
+
+IBUI-001 through IBUI-004 were delivered and verified as an **IBUI web pilot** in October 2026. IBUI-003.1 remains specified, not delivered; IBUI-005–008 remain proposals. The original DEC-003 describes the *initial isolation decision*, not an assertion that the pilot was never published.
+
+Fabrícamelo independently validated one-instruction **voice** order creation (either customer-product or product-customer order) and D-010 global/contextual Alexa session exit in December 2026. These outcomes demonstrate useful interaction patterns but do **not** establish that the same behaviors exist on the IBUI web channel, nor that a common framework is implemented.
+
+**Decision for now:** maintain IBUI independently and pause feature expansion while real-world use is assessed. Any adoption of voice-proven interactions in IBUI requires a scoped web proposal, explicit approval, tests and a separately authorized deployment. Related documentation: [roadmap](../roadmap/README.md), [Fabrícamelo decisions](https://github.com/cramoscr/fabricamelo/blob/main/project/decisions/decision-log.md).
