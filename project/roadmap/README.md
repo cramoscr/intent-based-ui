@@ -1,7 +1,13 @@
 # Roadmap — Intent-Based-UI
 
-**Updated:** 2026-10-14 (repository review)  
+**Updated:** 2026-12-12 (status reconciliation; no new IBUI release)  
 **Legend:** 🟩 [x] Done · 🟨 [ ] In progress · ⬜ [ ] Pending
+
+## Current portfolio status — 2026-12-12
+
+**IBUI web pilot:** IBUI-001, -002, -003 and -004 are delivered and user-verified in production, as documented below. **IBUI-003.1 remains pending**, and -005 through -008 are only proposals. New feature development is paused; no release or product generalization is authorized by this status update.
+
+**Related, separate Fabrícamelo evidence:** on December 12, 2026, the Alexa/Fabrícamelo/Cirios-App voice flow was confirmed working for both «crear un pedido para Maricarmen de un cirio» and «crear un pedido de un cirio para Maricarmen», and D-010 contextual/global conversational exit was validated on a real Alexa device. The backend passed 315 automated tests and [Firebase Functions production CD #158](https://github.com/cramoscr/fabricamelo/actions/runs/48986897879). This does **not** make one-shot ordering or Alexa exit an IBUI web feature. Consider their interaction design as input for a future IBUI decision, after user validation.
 
 ## Foundation
 - 🟩 [x] Independent public repository, vision and project structure.
@@ -76,6 +82,9 @@
 - ⬜ [ ] Reassess priorities after the freeze; future IBUI-005–008 remain proposals, not active commitments.
 
 ## Immediate next step
-Prioritize IBUI-003.1 dialogue simplification and verify the explicitly authorized deployment mechanism. Do not claim the revised create-order flow has been implemented until its code and behavior are verified.
+
+**Do not start another IBUI feature automatically.** First assess Jenny's day-to-day experience with the existing operational tools and decide whether the pending IBUI-003.1 dialogue simplification is worth implementing. Confirm the web deployment marker only when an IBUI release is explicitly authorized. Keep Alexa functionality and IBUI web functionality documented separately.
+
+Historical October 2026 delivery/freeze checkboxes above are preserved as a record of the plan at that time; they are not current unfinished commitments.
 
 > A completed milestone is not the same as a planned or partially specified milestone.
